@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "StrictFit",
+    "slug": "strictfit",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#101210",
+    "android": {
+      "package": "com.strictfit.app"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store"
+    ]
+  }
+}
