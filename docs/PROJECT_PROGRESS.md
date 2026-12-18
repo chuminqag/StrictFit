@@ -305,7 +305,7 @@ Checkpoint 04/12/2026. Giao diện và luồng chạy thử trên Android đã �
 | Trang chủ và điều hướng | `mobile/src/screens/HomeScreen.js`, `mobile/src/services/home.mjs`, `mobile/src/navigation/AppTabs.js`, `mobile/src/navigation/RootNavigator.js` |
 | Giao diện | `mobile/src/components/ui.js`, `mobile/src/screens/{ProfileScreen,ProgressScreens,WorkoutCalendarScreen,WorkoutPlanScreens,WorkoutHistoryScreen}.js` |
 | Android | `mobile/app.config.js`, `scripts/Build-AndroidDemo.ps1`, `mobile/package.json`, `mobile/package-lock.json` |
-| Kiểm thử và tài liệu | `backend/tests/integration/workoutExecution.test.js`, `README.md`, `docs/DEMO_GIANG_VIEN.md`, `docs/implementation-plan.md`, `docs/PROJECT_PROGRESS.md` |
+| Kiểm thử và tài liệu | `backend/tests/integration/workoutExecution.test.js`, `README.md`, `docs/implementation-plan.md`, `docs/PROJECT_PROGRESS.md` |
 
 ### Kết quả thực tế
 
@@ -333,7 +333,7 @@ Checkpoint 05/12/2026. Bộ tài liệu nộp đồ án đã được đối chi
 | [Cơ sở dữ liệu](database.md) | Sáu collection, tham chiếu và chỉ mục, sơ đồ ER, cách tìm một set theo tài khoản demo. |
 | [REST API](api.md) | 36 tổ hợp method và đường dẫn, quyền, dữ liệu gửi nhận, phân trang, ví dụ và mã lỗi. |
 | [Thuật toán](algorithms.md) | Từ hồ sơ đến tổ hợp bài, thời lượng, quy tắc kỷ luật, số liệu thực và cách tính điểm. |
-| [Kiểm thử](testing.md), [demo 10 phút](DEMO_GIANG_VIEN.md) | Lệnh chạy, kết quả đo được, lịch trình trên app, cách đối chiếu MongoDB và phần còn mở. |
+| [Kiểm thử](testing.md) | Lệnh chạy, kết quả đo được, lịch trình trên app, cách đối chiếu MongoDB và phần còn mở. |
 
 ### Kiểm tra đã thực hiện
 
@@ -343,7 +343,7 @@ Checkpoint 05/12/2026. Bộ tài liệu nộp đồ án đã được đối chi
 
 ### Chạy thử và nội dung bảo vệ
 
-Mở ba PowerShell theo mục [Lệnh demo trên máy đã cài](DEMO_GIANG_VIEN.md#lệnh-demo-trên-máy-đã-cài). Tạo bản xem trước rồi quay lại, ghi một set của buổi hôm nay và đối chiếu `sets` trong `workoutlogs` với tổng set ở tab **Tiến độ**. Khi trình bày, giải thích vì sao một set đã ghi làm tăng tổng set ngay, còn Discipline Score chỉ thay đổi theo các buổi hoàn thành hoặc đã hết hạn.
+Mở các cửa sổ PowerShell theo hướng dẫn trong [README](../README.md). Tạo bản xem trước rồi quay lại, ghi một set của buổi hôm nay và đối chiếu `sets` trong `workoutlogs` với tổng set ở tab **Tiến độ**. Khi trình bày, giải thích vì sao một set đã ghi làm tăng tổng set ngay, còn Discipline Score chỉ thay đổi theo các buổi hoàn thành hoặc đã hết hạn.
 
 ### Nghiệm thu bổ sung · 08/12/2026
 
@@ -357,4 +357,4 @@ Các phase 1–9 đã hoàn tất. Nghiệm thu bổ sung sau khi cấu hình An
 - ADB hiện chưa liệt kê điện thoại thật. Cài APK và đăng nhập trực tiếp trên điện thoại vẫn cần người dùng thử.
 - `backend/.env.atlas.local` đang để trống `MONGODB_URI`. Chưa thể kiểm tra Atlas nếu chưa có URI hợp lệ và quyền IP/database user.
 
-Cách demo và lệnh cài APK được cập nhật trong [README](../README.md), [kịch bản 10 phút](DEMO_GIANG_VIEN.md) và [kết quả kiểm thử](testing.md). Phần còn cần phối hợp là cài thử APK trên điện thoại thật và cấu hình URI Atlas.
+Cách demo và lệnh cài APK được cập nhật trong [README](../README.md) và [kết quả kiểm thử](testing.md). Phần còn cần phối hợp là cài thử APK trên điện thoại thật và cấu hình URI Atlas.
