@@ -8,7 +8,6 @@ StrictFit hiện có tài khoản, hồ sơ, thư viện 53 bài, giáo án 4 tu
 
 | Bạn muốn tìm gì? | Mở tài liệu |
 | --- | --- |
-| Bắt đầu buổi trình bày và chọn thao tác trong 10 phút | [Kịch bản demo với giảng viên](docs/DEMO_GIANG_VIEN.md) |
 | Giải thích năm tab, luồng qua backend và thời điểm lưu giáo án | [Kiến trúc, sơ đồ ca sử dụng và sơ đồ trình tự](docs/architecture.md) |
 | Mở đúng collection và chỉ ra một set vừa ghi | [Schema, chỉ mục và sơ đồ ER](docs/database.md) |
 | Trình bày cách chọn ngày, bài tập, set, rep và cách tính điểm | [Thuật toán và công thức](docs/algorithms.md) |
